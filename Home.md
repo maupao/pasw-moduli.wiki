@@ -9,4 +9,7 @@ Adesso bisogna solo capire come lavorare in questo ambiente.
 Un breve verbale della videoconferenza lo si può trovare a questo <a href="http://piratepad.net/pasw-form">indirizzo</a>
 
 ##Moduli per Wordpress
-Nei file sono presenti alcuni moduli predisposti per il plugin Contact Form 7 (cf7). Per l'estrazione e la consultazione dei dati raccolti è necessario anche il plugin Contact Form DB
+Nei file sono presenti alcuni moduli predisposti per il plugin Contact Form 7 (cf7).
+Oltre cf sono necessari altri plugin di "contorno":
+* Contact Form DB: Per l'estrazione e la consultazione dei dati raccolti
+* Contact Form 7 Datepicker: per avere la finestra del calendario alla scelta della data
