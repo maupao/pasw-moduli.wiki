@@ -12,4 +12,4 @@ Un breve verbale della videoconferenza lo si può trovare a questo <a href="http
 Nei file sono presenti alcuni moduli predisposti per il plugin Contact Form 7 (cf7).
 Oltre cf sono necessari altri plugin di "contorno":
 * Contact Form DB: Per l'estrazione e la consultazione dei dati raccolti
-* Contact Form 7 Datepicker: per avere la finestra del calendario alla scelta della data
+* <a href="https://github.com/relu/contact-form-7-datepicker/">Contact Form 7 Datepicker</a>: per avere la finestra del calendario alla scelta della data
