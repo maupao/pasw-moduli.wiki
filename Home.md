@@ -6,7 +6,9 @@ La scelta di github è data dalla possibilità di avere un luogo che sia raggiun
 Adesso bisogna solo capire come lavorare in questo ambiente.
 
 ## Alcune indicazioni
-Un breve verbale della videoconferenza lo si può trovare a questo <a href="http://piratepad.net/pasw-form">indirizzo</a><ref>aggiornamento 14/12/2019 il pad non è raggiungibile</ref>
+Un breve verbale della videoconferenza lo si può trovare a questo <a href="http://piratepad.net/pasw-form">indirizzo</a>
+
+aggiornamento 14/12/2019 il pad non è raggiungibile
 
 ## Moduli per Wordpress
 Nei file sono presenti alcuni moduli predisposti per il plugin Contact Form 7 (cf7).
