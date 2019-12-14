@@ -6,7 +6,7 @@ La scelta di github è data dalla possibilità di avere un luogo che sia raggiun
 Adesso bisogna solo capire come lavorare in questo ambiente.
 
 ## Alcune indicazioni
-Un breve verbale della videoconferenza lo si può trovare a questo <a href="http://piratepad.net/pasw-form">indirizzo</a>
+Un breve verbale della videoconferenza lo si può trovare a questo <a href="http://piratepad.net/pasw-form">indirizzo</a><ref aggiornamento 14/12/2019 il pad non è raggiungibile>
 
 ## Moduli per Wordpress
 Nei file sono presenti alcuni moduli predisposti per il plugin Contact Form 7 (cf7).
@@ -15,3 +15,5 @@ Oltre cf sono necessari altri plugin di "contorno":
 * <a href="https://github.com/relu/contact-form-7-datepicker/">Contact Form 7 Datepicker</a>: per avere la finestra del calendario alla scelta della data
 
 Il plugin di estrazione dei dati non è più presente nei repository dei plugin di WordPress, maggiori indicazioni si possono trovare nel <a href="https://cfdbplugin.com/">sito dello sviluppatore</a>, Michael Simpson.
+
+</references>
